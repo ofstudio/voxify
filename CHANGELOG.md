@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.1.5] - 2026-12-31
+
+### Changed
+
+- Updated `yt-dlp` to version `2026.12.12`.
+
 ## [v1.1.4] - 2026-09-24
 
 ### Fixed
@@ -115,7 +121,9 @@ Initial public release (tagged `v0.0.1`).
 
 ---
 
-[Unreleased]: https://github.com/ofstudio/voxify/compare/v1.1.4...HEAD
+[Unreleased]: https://github.com/ofstudio/voxify/compare/v1.1.5...HEAD
+
+[v1.1.5]: https://github.com/ofstudio/voxify/compare/v1.1.4...v1.1.5
 
 [v1.1.4]: https://github.com/ofstudio/voxify/compare/v1.1.3...v1.1.4
 
